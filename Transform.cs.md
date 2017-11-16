@@ -29,7 +29,10 @@ This is the parent object that has a Transform class.
 
 ## Public Methods
 ### Transform()
+This is the default constructor for the class, when called scale is set to Vector3.One, position set to Vector3.Zero, rotation set to Quaternion.Identity and parent set to null.
 ### Update()
+The World Matrix is not calculated until this method is called, this should be called within the IHasTransform's Update(GameTime gameTime) method.
 
 ## Public Static Properties
 ### Identity
+This returns a newly constructed instance of the Transform class.
