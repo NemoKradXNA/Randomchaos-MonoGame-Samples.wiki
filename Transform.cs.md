@@ -11,13 +11,21 @@ For example, you may want to attach a light to the end of a shot gun, simply set
 ## Public Properties
 Properties that have been denoted as public scope.
 ### Vector3 Scale
+This is the global scale of the object. 
 ### Vector3 LocalScale
+This is the scale of the object in relation to the parent objects transform.
 ### Vector3 Position
+This is the global position of the object.
 ### Vector3 LocaPosition
+This is the position of the object in relation to the parent objects transform.
 ### Quaternion Rotation
+This is the global rotation of the object.
 ### Quaternion LocalRotation
+This is the rotation of the object in relation to the parent objects transform/
 ### Matrix World
+This is the objects world matrix.
 ### IHasTransform Parent
+This is the parent object that has a Transform class.
 
 ## Public Methods
 ### Transform()
