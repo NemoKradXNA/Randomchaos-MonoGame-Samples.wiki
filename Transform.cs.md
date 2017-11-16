@@ -12,8 +12,16 @@ Properties that have been denoted as public scope.
 This is the global scale of the object. 
 ### Vector3 LocalScale
 This is the scale of the object in relation to the parent objects transform.
+### Vector2 Scale2D
+The 2D representation of Scale
+### Vector2 LocalScale2D
+The 2D representation of LocalScale
 ### Vector3 Position
 This is the global position of the object.
+### Vector2 Position2D
+The 2D representation of Position
+### Vector2 LocalPosition2D
+The 2D representation of LocalPosition
 ### Vector3 LocaPosition
 This is the position of the object in relation to the parent objects transform.
 ### Quaternion Rotation
