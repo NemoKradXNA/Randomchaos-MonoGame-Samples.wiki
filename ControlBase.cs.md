@@ -1,4 +1,4 @@
-# RandomchaosMGUIBase.ControlBase
+# RandomchaosMGUIBase.UIBaseClasses.ControlBase
 This class is derived from DrawableGameComponent and implements the [[IHasTransform | IHasTransform.cs]] interface. It is the base classed used for all the UI elements.
 
 ## Events
