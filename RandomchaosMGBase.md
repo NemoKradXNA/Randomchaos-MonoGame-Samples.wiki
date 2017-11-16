@@ -2,10 +2,13 @@ This project has all the basic elements needed for the resulting projects, from 
 
 # InputManagers
 [[KeyboardStateManager.cs | KeyboardStateManager.cs]]
+
 [[MouseRenderer.cs | MouseRenderer.cs]]
+
 [[MouseStateManager.cs | MouseStateManager.cs]]
 
 # Interfaces
 [[IHasTransform.cs | IHasTransform.cs]]
 
+# General
 [[Transform.cs | Transform.cs]]
