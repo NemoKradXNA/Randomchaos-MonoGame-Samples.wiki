@@ -1,7 +1,7 @@
 This project has all the base elements for simple UI, windows, buttons, text box's and more as I add them :)
 
 # Delegates
-[[UIDelegaates.cs | UIDelegaates.cs]]
+[[UIDelegates.cs | UIDelegates.cs]]
 # Enums
 # UIBaseClasses
 [[ButtonBase.cs | ButtonBase.cs]]
