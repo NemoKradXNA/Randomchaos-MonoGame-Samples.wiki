@@ -14,7 +14,8 @@ Is true if NumLock is active.
 Is true if CapsLock is active
 ### bool ShiftIsDown
 Is true if either Shit key is down.
-
+### bool CtrlIsDown
+Is true if either Ctrl key is down.
 ## Public Methods
 ### KeyboardStateManager(Game game)
 This is the class constructor, it put's this instance of the class into the Game.Components list as well as registering it's self as a Game.Service.
