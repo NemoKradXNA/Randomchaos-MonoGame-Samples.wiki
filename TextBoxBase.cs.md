@@ -8,6 +8,8 @@ Color of the text in the text box.
 The prompt text, this is text you can use to indicate the fields use.
 ### string Text
 This is the actual text in the text box.
+### string SelectedText
+This is the text currently selected.
 ### int CursorPos
 This is the current cursor position in the text box.
 
