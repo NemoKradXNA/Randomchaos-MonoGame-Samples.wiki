@@ -15,3 +15,7 @@ This project has all the base elements for simple UI, windows, buttons, text box
 [[WindowBase.cs | WindowBase.cs]]
 
 [[WindowTitleBar.cs | WindowTitleBar.cs]]
+
+[[FileWindowsBase.cs | FileWindowsBase.cs]]
+
+[[LabelBase.cs | LabelBase.cs]]
