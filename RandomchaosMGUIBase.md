@@ -12,9 +12,9 @@ This project has all the base elements for simple UI, windows, buttons, text box
 
 [[LabelBase.cs | LabelBase.cs]]
 
-[[ListItemBase.cs | ListItemBase.cs]]
-
 [[ListBoxBase.cs | ListBoxBase.cs]]
+
+[[ListItemBase.cs | ListItemBase.cs]]
 
 [[ScreenCanvasBase.cs | ScreenCanvasBase.cs]]
 
