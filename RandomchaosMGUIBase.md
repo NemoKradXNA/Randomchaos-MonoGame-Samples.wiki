@@ -10,6 +10,8 @@ This project has all the base elements for simple UI, windows, buttons, text box
 
 [[FileWindowsBase.cs | FileWindowsBase.cs]]
 
+[[ImageBase.cs | ImageBase.cs]]
+
 [[LabelBase.cs | LabelBase.cs]]
 
 [[ListBoxBase.cs | ListBoxBase.cs]]
@@ -17,6 +19,10 @@ This project has all the base elements for simple UI, windows, buttons, text box
 [[ListItemBase.cs | ListItemBase.cs]]
 
 [[ScreenCanvasBase.cs | ScreenCanvasBase.cs]]
+
+[[ScrollBarBase.cs | ScrollBarBase.cs]]
+
+[[ScrollRectangleBase.cs | ScrollRectangleBase.cs]]
 
 [[TextBoxBase.cs | TextBoxBase.cs]]
 
